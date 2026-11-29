@@ -187,3 +187,4 @@
 | 2026-11-27 | Juma | 📚 Nazariya | Node.js va Edge Runtime Arxitekturasi | [2026-11-27-node-vs-edge-runtime.md](konspektlar/2026-11-27-node-vs-edge-runtime.md) | ✅ Bajarildi |
 | 2026-11-28 | Shanba | 💻 Amaliyot | Server-Sent Events (SSE) va Realtime Data Streaming | [2026-11-28-server-sent-events-streaming.ts](amaliyot/2026-11-28-server-sent-events-streaming.ts) | ✅ Bajarildi |
 | 2026-11-29 | Yakshanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-11-29-route-intercepting-parallel-modals.md](konspektlar/2026-11-29-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
+| 2026-11-29 | Yakshanba | 📚 Nazariya | Advanced CSS: View Transitions API va Morph Animations | [2026-11-29-view-transitions-morph.md](konspektlar/2026-11-29-view-transitions-morph.md) | ✅ Bajarildi |
