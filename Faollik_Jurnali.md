@@ -190,3 +190,4 @@
 | 2026-11-29 | Yakshanba | 📚 Nazariya | Advanced CSS: View Transitions API va Morph Animations | [2026-11-29-view-transitions-morph.md](konspektlar/2026-11-29-view-transitions-morph.md) | ✅ Bajarildi |
 | 2026-11-30 | Dushanba | 💻 Amaliyot | TypeScript Monads va Functional Error Handling (Result Type) | [2026-11-30-typescript-monads-result-type.ts](amaliyot/2026-11-30-typescript-monads-result-type.ts) | ✅ Bajarildi |
 | 2026-11-30 | Dushanba | 💻 Amaliyot | Web Audio API va Audio Visualization in Browser | [2026-11-30-web-audio-api-visualizer.ts](amaliyot/2026-11-30-web-audio-api-visualizer.ts) | ✅ Bajarildi |
+| 2026-12-02 | Chorshanba | 💻 Amaliyot | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-02-route-intercepting-parallel-modals.ts](amaliyot/2026-12-02-route-intercepting-parallel-modals.ts) | ✅ Bajarildi |
