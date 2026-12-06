@@ -196,3 +196,4 @@
 | 2026-12-05 | Shanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-05-route-intercepting-parallel-modals.md](konspektlar/2026-12-05-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
 | 2026-12-05 | Shanba | 📚 Nazariya | Advanced CSS: View Transitions API va Morph Animations | [2026-12-05-view-transitions-morph.md](konspektlar/2026-12-05-view-transitions-morph.md) | ✅ Bajarildi |
 | 2026-12-06 | Yakshanba | 💻 Amaliyot | Web Components: Custom Elements va Shadow DOM | [2026-12-06-web-components-shadow-dom.ts](amaliyot/2026-12-06-web-components-shadow-dom.ts) | ✅ Bajarildi |
+| 2026-12-06 | Yakshanba | 💻 Amaliyot | Node.js va Edge Runtime Arxitekturasi | [2026-12-06-node-vs-edge-runtime.ts](amaliyot/2026-12-06-node-vs-edge-runtime.ts) | ✅ Bajarildi |
