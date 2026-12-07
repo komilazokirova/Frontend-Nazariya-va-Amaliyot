@@ -198,3 +198,4 @@
 | 2026-12-06 | Yakshanba | 💻 Amaliyot | Web Components: Custom Elements va Shadow DOM | [2026-12-06-web-components-shadow-dom.ts](amaliyot/2026-12-06-web-components-shadow-dom.ts) | ✅ Bajarildi |
 | 2026-12-06 | Yakshanba | 💻 Amaliyot | Node.js va Edge Runtime Arxitekturasi | [2026-12-06-node-vs-edge-runtime.ts](amaliyot/2026-12-06-node-vs-edge-runtime.ts) | ✅ Bajarildi |
 | 2026-12-07 | Dushanba | 📚 Nazariya | Web Components: Custom Elements va Shadow DOM | [2026-12-07-web-components-shadow-dom.md](konspektlar/2026-12-07-web-components-shadow-dom.md) | ✅ Bajarildi |
+| 2026-12-07 | Dushanba | 📚 Nazariya | Web Audio API va Audio Visualization in Browser | [2026-12-07-web-audio-api-visualizer.md](konspektlar/2026-12-07-web-audio-api-visualizer.md) | ✅ Bajarildi |
