@@ -202,3 +202,4 @@
 | 2026-12-08 | Seshanba | 💻 Amaliyot | Advanced CSS: View Transitions API va Morph Animations | [2026-12-08-view-transitions-morph.ts](amaliyot/2026-12-08-view-transitions-morph.ts) | ✅ Bajarildi |
 | 2026-12-09 | Chorshanba | 📚 Nazariya | Server-Sent Events (SSE) va Realtime Data Streaming | [2026-12-09-server-sent-events-streaming.md](konspektlar/2026-12-09-server-sent-events-streaming.md) | ✅ Bajarildi |
 | 2026-12-11 | Juma | 📚 Nazariya | Web Components: Custom Elements va Shadow DOM | [2026-12-11-web-components-shadow-dom.md](konspektlar/2026-12-11-web-components-shadow-dom.md) | ✅ Bajarildi |
+| 2026-12-12 | Shanba | 💻 Amaliyot | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-12-route-intercepting-parallel-modals.ts](amaliyot/2026-12-12-route-intercepting-parallel-modals.ts) | ✅ Bajarildi |
