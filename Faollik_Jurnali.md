@@ -205,3 +205,4 @@
 | 2026-12-12 | Shanba | 💻 Amaliyot | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-12-route-intercepting-parallel-modals.ts](amaliyot/2026-12-12-route-intercepting-parallel-modals.ts) | ✅ Bajarildi |
 | 2026-12-13 | Yakshanba | 📚 Nazariya | Node.js va Edge Runtime Arxitekturasi | [2026-12-13-node-vs-edge-runtime.md](konspektlar/2026-12-13-node-vs-edge-runtime.md) | ✅ Bajarildi |
 | 2026-12-13 | Yakshanba | 📚 Nazariya | Server-Sent Events (SSE) va Realtime Data Streaming | [2026-12-13-server-sent-events-streaming.md](konspektlar/2026-12-13-server-sent-events-streaming.md) | ✅ Bajarildi |
+| 2026-12-15 | Seshanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-15-route-intercepting-parallel-modals.md](konspektlar/2026-12-15-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
