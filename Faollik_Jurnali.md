@@ -211,3 +211,4 @@
 | 2026-12-17 | Payshanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-17-route-intercepting-parallel-modals.md](konspektlar/2026-12-17-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
 | 2026-12-17 | Payshanba | 📚 Nazariya | Server-Sent Events (SSE) va Realtime Data Streaming | [2026-12-17-server-sent-events-streaming.md](konspektlar/2026-12-17-server-sent-events-streaming.md) | ✅ Bajarildi |
 | 2026-12-18 | Juma | 💻 Amaliyot | TypeScript Monads va Functional Error Handling (Result Type) | [2026-12-18-typescript-monads-result-type.ts](amaliyot/2026-12-18-typescript-monads-result-type.ts) | ✅ Bajarildi |
+| 2026-12-18 | Juma | 💻 Amaliyot | Server-Sent Events (SSE) va Realtime Data Streaming | [2026-12-18-server-sent-events-streaming.ts](amaliyot/2026-12-18-server-sent-events-streaming.ts) | ✅ Bajarildi |
