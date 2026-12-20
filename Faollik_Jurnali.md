@@ -214,3 +214,4 @@
 | 2026-12-18 | Juma | 💻 Amaliyot | Server-Sent Events (SSE) va Realtime Data Streaming | [2026-12-18-server-sent-events-streaming.ts](amaliyot/2026-12-18-server-sent-events-streaming.ts) | ✅ Bajarildi |
 | 2026-12-19 | Shanba | 📚 Nazariya | Web Audio API va Audio Visualization in Browser | [2026-12-19-web-audio-api-visualizer.md](konspektlar/2026-12-19-web-audio-api-visualizer.md) | ✅ Bajarildi |
 | 2026-12-19 | Shanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-19-route-intercepting-parallel-modals.md](konspektlar/2026-12-19-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
+| 2026-12-20 | Yakshanba | 💻 Amaliyot | Web Audio API va Audio Visualization in Browser | [2026-12-20-web-audio-api-visualizer.ts](amaliyot/2026-12-20-web-audio-api-visualizer.ts) | ✅ Bajarildi |
