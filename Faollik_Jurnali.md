@@ -219,3 +219,4 @@
 | 2026-12-21 | Dushanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-21-route-intercepting-parallel-modals.md](konspektlar/2026-12-21-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
 | 2026-12-22 | Seshanba | 💻 Amaliyot | Advanced CSS: View Transitions API va Morph Animations | [2026-12-22-view-transitions-morph.ts](amaliyot/2026-12-22-view-transitions-morph.ts) | ✅ Bajarildi |
 | 2026-12-22 | Seshanba | 💻 Amaliyot | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-22-route-intercepting-parallel-modals.ts](amaliyot/2026-12-22-route-intercepting-parallel-modals.ts) | ✅ Bajarildi |
+| 2026-12-23 | Chorshanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-23-route-intercepting-parallel-modals.md](konspektlar/2026-12-23-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
