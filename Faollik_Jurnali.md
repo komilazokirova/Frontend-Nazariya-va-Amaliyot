@@ -221,3 +221,4 @@
 | 2026-12-22 | Seshanba | 💻 Amaliyot | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-22-route-intercepting-parallel-modals.ts](amaliyot/2026-12-22-route-intercepting-parallel-modals.ts) | ✅ Bajarildi |
 | 2026-12-23 | Chorshanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-23-route-intercepting-parallel-modals.md](konspektlar/2026-12-23-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
 | 2026-12-23 | Chorshanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-23-route-intercepting-parallel-modals.md](konspektlar/2026-12-23-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
+| 2026-12-24 | Payshanba | 💻 Amaliyot | Server-Sent Events (SSE) va Realtime Data Streaming | [2026-12-24-server-sent-events-streaming.ts](amaliyot/2026-12-24-server-sent-events-streaming.ts) | ✅ Bajarildi |
