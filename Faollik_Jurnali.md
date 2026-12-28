@@ -230,3 +230,4 @@
 | 2026-12-26 | Shanba | 💻 Amaliyot | Node.js va Edge Runtime Arxitekturasi | [2026-12-26-node-vs-edge-runtime.ts](amaliyot/2026-12-26-node-vs-edge-runtime.ts) | ✅ Bajarildi |
 | 2026-12-27 | Yakshanba | 📚 Nazariya | Web Audio API va Audio Visualization in Browser | [2026-12-27-web-audio-api-visualizer.md](konspektlar/2026-12-27-web-audio-api-visualizer.md) | ✅ Bajarildi |
 | 2026-12-27 | Yakshanba | 📚 Nazariya | Web Components: Custom Elements va Shadow DOM | [2026-12-27-web-components-shadow-dom.md](konspektlar/2026-12-27-web-components-shadow-dom.md) | ✅ Bajarildi |
+| 2026-12-28 | Dushanba | 💻 Amaliyot | Node.js va Edge Runtime Arxitekturasi | [2026-12-28-node-vs-edge-runtime.ts](amaliyot/2026-12-28-node-vs-edge-runtime.ts) | ✅ Bajarildi |
