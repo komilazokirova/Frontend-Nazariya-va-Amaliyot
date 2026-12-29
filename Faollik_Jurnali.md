@@ -232,3 +232,4 @@
 | 2026-12-27 | Yakshanba | 📚 Nazariya | Web Components: Custom Elements va Shadow DOM | [2026-12-27-web-components-shadow-dom.md](konspektlar/2026-12-27-web-components-shadow-dom.md) | ✅ Bajarildi |
 | 2026-12-28 | Dushanba | 💻 Amaliyot | Node.js va Edge Runtime Arxitekturasi | [2026-12-28-node-vs-edge-runtime.ts](amaliyot/2026-12-28-node-vs-edge-runtime.ts) | ✅ Bajarildi |
 | 2026-12-29 | Seshanba | 📚 Nazariya | Node.js va Edge Runtime Arxitekturasi | [2026-12-29-node-vs-edge-runtime.md](konspektlar/2026-12-29-node-vs-edge-runtime.md) | ✅ Bajarildi |
+| 2026-12-29 | Seshanba | 📚 Nazariya | Next.js Route Intercepting va Parallel Modals Pattern | [2026-12-29-route-intercepting-parallel-modals.md](konspektlar/2026-12-29-route-intercepting-parallel-modals.md) | ✅ Bajarildi |
