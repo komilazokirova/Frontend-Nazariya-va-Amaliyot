@@ -239,3 +239,4 @@
 | 2026-12-31 | Payshanba | 📚 Nazariya | TypeScript Monads va Functional Error Handling (Result Type) | [2026-12-31-typescript-monads-result-type.md](konspektlar/2026-12-31-typescript-monads-result-type.md) | ✅ Bajarildi |
 | 2027-01-01 | Juma | 💻 Amaliyot | TypeScript Monads va Functional Error Handling (Result Type) | [2027-01-01-typescript-monads-result-type.ts](amaliyot/2027-01-01-typescript-monads-result-type.ts) | ✅ Bajarildi |
 | 2027-01-01 | Juma | 💻 Amaliyot | Advanced CSS: View Transitions API va Morph Animations | [2027-01-01-view-transitions-morph.ts](amaliyot/2027-01-01-view-transitions-morph.ts) | ✅ Bajarildi |
+| 2027-01-02 | Shanba | 📚 Nazariya | Advanced CSS: View Transitions API va Morph Animations | [2027-01-02-view-transitions-morph.md](konspektlar/2027-01-02-view-transitions-morph.md) | ✅ Bajarildi |
