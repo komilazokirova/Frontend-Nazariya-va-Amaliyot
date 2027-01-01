@@ -238,3 +238,4 @@
 | 2026-12-31 | Payshanba | 📚 Nazariya | Web Components: Custom Elements va Shadow DOM | [2026-12-31-web-components-shadow-dom.md](konspektlar/2026-12-31-web-components-shadow-dom.md) | ✅ Bajarildi |
 | 2026-12-31 | Payshanba | 📚 Nazariya | TypeScript Monads va Functional Error Handling (Result Type) | [2026-12-31-typescript-monads-result-type.md](konspektlar/2026-12-31-typescript-monads-result-type.md) | ✅ Bajarildi |
 | 2027-01-01 | Juma | 💻 Amaliyot | TypeScript Monads va Functional Error Handling (Result Type) | [2027-01-01-typescript-monads-result-type.ts](amaliyot/2027-01-01-typescript-monads-result-type.ts) | ✅ Bajarildi |
+| 2027-01-01 | Juma | 💻 Amaliyot | Advanced CSS: View Transitions API va Morph Animations | [2027-01-01-view-transitions-morph.ts](amaliyot/2027-01-01-view-transitions-morph.ts) | ✅ Bajarildi |
