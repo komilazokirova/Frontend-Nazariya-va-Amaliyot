@@ -240,3 +240,4 @@
 | 2027-01-01 | Juma | 💻 Amaliyot | TypeScript Monads va Functional Error Handling (Result Type) | [2027-01-01-typescript-monads-result-type.ts](amaliyot/2027-01-01-typescript-monads-result-type.ts) | ✅ Bajarildi |
 | 2027-01-01 | Juma | 💻 Amaliyot | Advanced CSS: View Transitions API va Morph Animations | [2027-01-01-view-transitions-morph.ts](amaliyot/2027-01-01-view-transitions-morph.ts) | ✅ Bajarildi |
 | 2027-01-02 | Shanba | 📚 Nazariya | Advanced CSS: View Transitions API va Morph Animations | [2027-01-02-view-transitions-morph.md](konspektlar/2027-01-02-view-transitions-morph.md) | ✅ Bajarildi |
+| 2027-01-02 | Shanba | 📚 Nazariya | Web Components: Custom Elements va Shadow DOM | [2027-01-02-web-components-shadow-dom.md](konspektlar/2027-01-02-web-components-shadow-dom.md) | ✅ Bajarildi |
